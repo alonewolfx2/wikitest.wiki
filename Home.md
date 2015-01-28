@@ -9,7 +9,7 @@
 [New GPIO Map](#new_gpio_map)<br />
 [Old GPIO Map](#old_gpio_map)<br />
 ###node module
-[baz](#baz)
+[baz](#baz.abc)
 [node.restart()](#node.restart)<br />
 [node.dsleep()](#nm_dsleep)<br />
 [node.info()](#nm_info)<br />
@@ -149,7 +149,7 @@
 
 **-**[Back to Index](#index)
 
-## baz
+## baz.abc
 # Summary
 - Easy to access wireless router
 - Based on Lua 5.1.4, Developers are supposed to have experience with Lua Program language.
