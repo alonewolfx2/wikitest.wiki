@@ -266,7 +266,7 @@ nil
 
 
 <a id="nm_dsleep"></a>
-## node.dsleep()
+## nm_dsleep
 ####Description
 
 Enter deep sleep mode, wake up when timed out<br />
@@ -294,7 +294,7 @@ nil
 **-** [Back to Index](#index)
 
 <a id="nm_info"></a>
-## node.info()
+## nm_info
 ####Description
 return NodeMCU version, chipid, flashid, flash size, flash mode, flash speed.
 
@@ -320,7 +320,7 @@ number: majorVer, minorVer, devVer, chipid, flashid, flashsize, flashmode, flash
 **-** [Back to Index](#index)
 
 <a id="nm_chipid"></a>
-## node.chipid()
+## nm_chipid
 ####Description
 return chip ID
 
@@ -345,7 +345,7 @@ number:chip ID
 **-** [Back to Index](#index)
 
 <a id="nm_flashid"></a>
-## node.flashid()
+## nm_flashid
 ####Description
 return flashid ID
 
@@ -370,7 +370,7 @@ number:flash ID
 **-** [Back to Index](#index)
 
 <a id="nm_heap"></a>
-## node.heap()
+## nm_heap
 ####Description
 return the remain HEAP size in bytes
 
@@ -396,7 +396,7 @@ number: system heap size left in bytes
 
 
 <a id="nm_key"></a>
-## node.key()
+## nm_key
 ####Description
 define button function, button is connected to GPIO16.
 
@@ -423,7 +423,7 @@ nil
 
 
 <a id="nm_led"></a>
-## node.led()
+## nm_led
 ####Description
 setup the on/off time for led, which connected to GPIO16, multiplexing with node.key()
 
@@ -451,7 +451,7 @@ nil
 
 
 <a id="nm_input"></a>
-## node.input()
+## nm_input
 ####Description
 accept a string and put the string into Lua interpretor.<br />
 same as pcall(loadstring(str)) but support multi seperated line.
@@ -479,7 +479,7 @@ nil
 
 
 <a id="nm_output"></a>
-## node.output()
+## nm_output
 ####Description
 direct output from lua interpretor to a call back function.
 
@@ -532,7 +532,7 @@ nil
 
 
 <a id="nm_readvdd33"></a>
-## node.readvdd33()
+## nm_readvdd33
 ####Description
 Reading vdd33 pin voltage
 
