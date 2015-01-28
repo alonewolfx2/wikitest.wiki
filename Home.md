@@ -3,7 +3,6 @@
 ###version 0.9.5 build 2015-01-24
 
 
-<a id="index"></a>
 ##INDEX
 [Change Log](https://github.com/nodemcu/nodemcu-firmware/wiki)<br />
 [New GPIO Map](#new_gpio_map)<br />
@@ -159,7 +158,7 @@
 
 ##GPIO NEW TABLE ( Build 20141219 and later)
 
-<a id="new_gpio_map"></a>
+##new_gpio_map
 <table>
   <tr>
     <th scope="col">IO index</th><th scope="col">ESP8266 pin</th><th scope="col">IO index</th><th scope="col">ESP8266 pin</th>
@@ -197,7 +196,7 @@
 
 ##GPIO OLD TABLE (Before build 20141212)
 
-<a id="old_gpio_map"></a>
+##old_gpio_map
 <table>
   <tr>
     <th scope="col">IO index</th><th scope="col">ESP8266 pin</th><th scope="col">IO index</th><th scope="col">ESP8266 pin</th>
