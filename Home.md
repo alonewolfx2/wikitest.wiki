@@ -9,7 +9,7 @@
 [New GPIO Map](#new_gpio_map)<br />
 [Old GPIO Map](#old_gpio_map)<br />
 ###node module
-[node.restart()](#node.restart)<br />
+[node.restart()](#nm_restart)<br />
 [node.dsleep()](#nm_dsleep)<br />
 [node.info()](#nm_info)<br />
 [node.chipid()](#nm_chipid)<br />
@@ -148,7 +148,6 @@
 
 **-**[Back to Index](#index)
 
-## baz_abc
 # Summary
 - Easy to access wireless router
 - Based on Lua 5.1.4, Developers are supposed to have experience with Lua Program language.
@@ -240,7 +239,7 @@ See NodeMCU flash tool:<br />
 
 #node module
 <a id="nm_restart"></a>
-## node.restart
+## nm_restart
 ####Description
 restart the chip.
 
@@ -266,8 +265,8 @@ nil
 **-** [Back to Index](#index)
 
 
-
-## nm_dsleep
+<a id="nm_dsleep"></a>
+## node.dsleep()
 ####Description
 
 Enter deep sleep mode, wake up when timed out<br />
