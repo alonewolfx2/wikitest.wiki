@@ -9,8 +9,7 @@
 [New GPIO Map](#new_gpio_map)<br />
 [Old GPIO Map](#old_gpio_map)<br />
 ###node module
-[baz](#baz)
-[node.restart()](#node.restart())<br />
+[node.restart()](#node.restart)<br />
 [node.dsleep()](#nm_dsleep)<br />
 [node.info()](#nm_info)<br />
 [node.chipid()](#nm_chipid)<br />
@@ -240,7 +239,7 @@ See NodeMCU flash tool:<br />
 
 #node module
 <a id="nm_restart"></a>
-## node.restart()
+## node.restart
 ####Description
 restart the chip.
 
