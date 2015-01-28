@@ -564,8 +564,8 @@ output
 
 **-** [Back to Index](#index)
 #file module
-<a id="fl_remove"></a>
-## file.remove()
+
+## fl_remove
 ####Description
 remove file from file system.
 
@@ -592,8 +592,8 @@ nil
 **-** [Back to Index](#index)
 
 
-<a id="fl_open"></a>
-## file.open()
+
+## fl_open
 ####Description
 open file.
 
@@ -630,8 +630,8 @@ true: file opened ok.
 **-** [Back to Index](#index)
 
 
-<a id="fl_close"></a>
-## file.close()
+
+## fl_close
 ####Description
 close the file.
 
@@ -660,8 +660,8 @@ nil
 **-** [Back to Index](#index)
 
 
-<a id="fl_readline"></a>
-## file.readline()
+
+## fl_readline
 ####Description
 read one line of file which is opened before.
 
@@ -691,8 +691,8 @@ return nil when EOF.
 **-** [Back to Index](#index)
 
 
-<a id="fl_writeline"></a>
-## file.writeline()
+
+## fl_writeline
 ####Description
 write string to file and add a '\n' at the end.
 
@@ -722,8 +722,8 @@ nil: there is error
 
 **-** [Back to Index](#index)
 
-<a id="fl_read"></a>
-## file.read()
+
+## fl_read
 ####Description
 read content of file which is opened before.
 
@@ -759,8 +759,8 @@ return nil when EOF.
 
 **-** [Back to Index](#index)
 
-<a id="fl_write"></a>
-## file.write()
+
+## fl_write
 ####Description
 write string to file.
 
@@ -791,8 +791,8 @@ nil: there is error
 **-** [Back to Index](#index)
 
 
-<a id="fl_flush"></a>
-## file.flush()
+
+## fl_flush
 ####Description
 flush to file.
 
@@ -823,8 +823,8 @@ nil
 **-** [Back to Index](#index)
 
 
-<a id="fl_seek"></a>
-## file.seek()
+
+## fl_seek
 ####Description
 Sets and gets the file position, measured from the beginning of the file, to the position given by offset plus a base specified by the string whence.
 
@@ -862,8 +862,8 @@ fail: returns nil
 **-** [Back to Index](#index)
 
 
-<a id="fl_list"></a>
-## file.list()
+
+## fl_list
 ####Description
 list all files.
 
@@ -890,8 +890,8 @@ a lua table which contains the {file name: file size} pairs
 
 **-** [Back to Index](#index)
 
-<a id="fl_format"></a>
-## file.format()
+
+## fl_format
 ####Description
 format file system.
 
