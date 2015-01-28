@@ -9,7 +9,6 @@
 [New GPIO Map](#new_gpio_map)<br />
 [Old GPIO Map](#old_gpio_map)<br />
 ###node module
-[baz](#baz_abc)
 [node.restart()](#node.restart)<br />
 [node.dsleep()](#nm_dsleep)<br />
 [node.info()](#nm_info)<br />
@@ -267,8 +266,8 @@ nil
 **-** [Back to Index](#index)
 
 
-##<a id="nm_dsleep"></a>
-## node.dsleep()
+
+## nm_dsleep
 ####Description
 
 Enter deep sleep mode, wake up when timed out<br />
